@@ -1,5 +1,5 @@
 import streamlit as st
-from main import agent_executor # Import our agent from the other file
+from config.agent import AGENT_EXECUTOR # Import our agent from the other file
 from langchain_core.messages import HumanMessage
 from typing import Dict, Any # Used to silence Pylance, as discussed!
 
@@ -31,7 +31,7 @@ if prompt := st.chat_input("What do you want to do?"):
         with st.spinner("Thinking..."):
             try:
                 # Call the agent (using type: ignore to keep Pylance happy)
-                response = agent_executor.invoke(input_state) # type: ignore 
+                response = AGENT_EXECUTOR.invoke(input_state) # type: ignore 
                 
                 # Extract the FINAL answer text from the agent's message list
                 final_message = response["messages"][-1]

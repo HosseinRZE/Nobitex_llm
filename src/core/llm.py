@@ -45,8 +45,5 @@ except Exception as e:
 
     llm = MockReactLLM()
 
-# ----------------------------------------------------
-# 2. Apply the Chat Wrapper (THE FINAL EXPORT)
-# ----------------------------------------------------
 # The agent requires a ChatModel, so we wrap the LLM here.
 CHAT_MODEL = ChatHuggingFace(llm=llm)
