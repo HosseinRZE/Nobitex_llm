@@ -1,0 +1,9 @@
+[project]
+name = "nobitex_llm"
+version = "0.1.0"
+description = "My awesome project"
+authors = [{ name = "HosseinRZE" }]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
